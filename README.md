@@ -16,7 +16,7 @@ I enjoy turning ideas into practical products, from real-time web apps to deskto
 
 ### Selected projects
 
-- **[Kien](https://github.com/Iki2a/Kien-Releases)** — a floating notch for Windows, with installers and automatic updates.
+- **[Kien](https://github.com/Iki2a/Kien)** — a floating notch for Windows, with installers and automatic updates.
 - **[BeeCollab](https://github.com/Iki2a/BeeCollab)** — a video meeting app with real-time chat, screen sharing, and participant controls.
 - **[DevKie CMS](https://github.com/Iki2a/DevkieCMS)** — a portfolio builder with a visual editor and GitHub project imports.
 
