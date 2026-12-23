@@ -22,7 +22,9 @@ I enjoy turning ideas into practical products, from real-time web apps to deskto
 
 ### Working with
 
-`TypeScript` · `Next.js` · `NestJS` · `Flutter` · `Python` · `PostgreSQL` · `Firebase`
+**Languages & scripting:** `TypeScript` · `JavaScript` · `Kotlin` · `Java` · `Rust` · `Python` · `HTML` · `CSS` · `PowerShell`
+
+**Frameworks & data:** `Next.js` · `React` · `NestJS` · `Jetpack Compose` · `Flutter` · `PostgreSQL` · `SQLite` · `Prisma` · `Firebase`
 
 ---
 
